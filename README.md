@@ -1,4 +1,4 @@
-## Hi, I'm Arturo 👋
+## Arturo Orea
 
 Junior **backend developer** (Node.js · TypeScript · PostgreSQL) building healthcare software in Madrid, and the React side of my own product. Open to junior backend or full-stack roles from **March 2027**.
 
