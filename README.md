@@ -1,6 +1,6 @@
 ## Arturo Orea
 
-Junior **backend developer** (Node.js · TypeScript · PostgreSQL) building healthcare software in Madrid, and the React side of my own product. Open to junior backend or full-stack roles from **March 2027**.
+Junior **backend developer** (Node.js · TypeScript · PostgreSQL) building healthcare software in Madrid, and the React side of my own product.
 
 **Now:** Backend Developer at Careexpand (dual training). On a private e-prescription platform I built doctor authentication (revocable sessions, TOTP 2FA), the integration with the medical council registry, certificate-based prescription signing and a second service connected through a Redis/BullMQ queue.
 
